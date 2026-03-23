@@ -1,0 +1,32 @@
+
+    
+
+.card{
+    
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    background-color: #b4b4b4;
+    border-radius: 8px;
+    padding-top: 80px;
+    overflow: hidden;
+    width: 300px;          /* fixed width */
+    height: 690px;  
+    
+}
+.display{
+     
+              /* fixed image height */
+    object-fit: contain;
+    display: block;
+    height: auto;
+    width: 300px;
+    aspect-ratio: 9/16;
+    background-color: rgb(237, 248, 248);
+}
+footer{
+    margin-bottom: 0;
+
+}

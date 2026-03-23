@@ -1,0 +1,9 @@
+.Main{
+    display: flex;
+    align-items: center;
+    padding-top: 90px;
+    justify-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}

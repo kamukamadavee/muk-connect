@@ -1,0 +1,63 @@
+
+.Login{
+    display: block;
+    flex-direction: column;
+    width: 310px;
+    padding-top: 100px;
+    border: 0px solid white;
+    justify-self: center;
+    padding: 80px 40px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px ;
+    overflow: hidden;
+    align-items: center;
+
+}
+h1{
+    color: black;
+    align-items: center; 
+    justify-self: center;
+}
+label{
+    color: rgb(22, 22, 22);
+    padding: 0px ;
+    margin-right: 110px;
+}
+ input{
+    border-radius: 7px;
+    padding: 10px 40px;
+    display: block;
+    border: none;
+    background-color: rgb(241, 228, 228);
+}
+
+
+button{
+    justify-self: center;
+    padding: 10px 15px;
+    justify-items: center;
+    border: rgb(236, 233, 228);
+    box-sizing: 3em;
+    border-radius: 5px;
+    box-shadow: 5px 5px 6px rgb(194, 189, 189);
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(74, 74, 190);
+}
+input:active{
+    border: 2px white;
+}
+.options{
+    justify-items: center;
+    
+    align-items: center;
+}
+.forget{
+    display: flex;
+}
+.opt{
+    display: flex;
+    align-items: center;
+    justify-self: center;
+}
